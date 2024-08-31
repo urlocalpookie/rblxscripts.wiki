@@ -1,1 +1,1 @@
-Welcome to the rblxscripts wiki!
+Welcome to the Wiki Page of Roblox Scripts!
